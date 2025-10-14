@@ -17,7 +17,7 @@ These days, I split my time between coding and sports — mainly **kickboxing** 
 [![Spring](https://skillicons.dev/icons?i=spring)](https://skillicons.dev) [![React](https://skillicons.dev/icons?i=react)](https://skillicons.dev) [![Vite](https://skillicons.dev/icons?i=vite)](https://skillicons.dev) [![Node.js](https://skillicons.dev/icons?i=nodejs)](https://skillicons.dev)  
 
 **Tools & Software:**  
-[![Git](https://skillicons.dev/icons?i=git)](https://skillicons.dev) [![Docker](https://skillicons.dev/icons?i=docker)](https://skillicons.dev) [![Linux](https://skillicons.dev/icons?i=linux)](https://skillicons.dev) [![VS Code](https://skillicons.dev/icons?i=vscode)](https://skillicons.dev) [![IntelliJ IDEA](https://skillicons.dev/icons?i=intellij)](https://skillicons.dev) [![Maven](https://skillicons.dev/icons?i=maven)](https://skillicons.dev) [![Gradle](https://skillicons.dev/icons?i=gradle)](https://skillicons.dev) [![Postman](https://skillicons.dev/icons?i=postman)](https://skillicons.dev) [![GitHub](https://skillicons.dev/icons?i=github)](https://skillicons.dev) [![pgAdmin](https://skillicons.dev/icons?i=postgres)](https://skillicons.dev) [![DBeaver](https://skillicons.dev/icons?i=dbeaver)](https://skillicons.dev)
+[![Git](https://skillicons.dev/icons?i=git)](https://skillicons.dev) [![Docker](https://skillicons.dev/icons?i=docker)](https://skillicons.dev) [![Linux](https://skillicons.dev/icons?i=linux)](https://skillicons.dev) [![VS Code](https://skillicons.dev/icons?i=vscode)](https://skillicons.dev) (https://skillicons.dev) [![Maven](https://skillicons.dev/icons?i=maven)](https://skillicons.dev) [![Gradle](https://skillicons.dev/icons?i=gradle)](https://skillicons.dev) [![Postman](https://skillicons.dev/icons?i=postman)](https://skillicons.dev) [![GitHub](https://skillicons.dev/icons?i=github)](https://skillicons.dev) [![pgAdmin](https://skillicons.dev/icons?i=postgres)](https://skillicons.dev) [![DBeaver](https://skillicons.dev/icons?i=dbeaver)](https://skillicons.dev)
 
 ## 🧩 Featured Projects
 - [SmartBox](https://github.com/cstefc/SmartBoxGIP) is a prototype smart home system developed as my final-year secondary school project. It allows users to control lights, locks, alarms, and music through a mobile app, showcasing my early programming skills in Java, Spring Boot, Android development, and basic IoT integration.
@@ -34,3 +34,4 @@ These days, I split my time between coding and sports — mainly **kickboxing** 
 ## 📫 Reach Me
 [LinkedIn](https://www.linkedin.com/in/stefosse)
 [Email](mailto:stef@osse.be)
+
