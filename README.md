@@ -29,7 +29,7 @@ I combine a love for coding with discipline from sports like **kickboxing** and 
 - Backend: Spring Boot, PostgreSQL, JWT authentication, CRUD endpoints  
 - Deployment: Docker, Docker Compose, Nginx, CI/CD with GitHub Actions  
 - Features: Project & goal management, step tracking, mock data for development  
-- [Live Demo](https://focus.osse.be/) | [Frontend Repo](https://github.com/cstefc/focus_track_ui) | [Backend Repo](https://github.com/cstefc/focus_track_api)  
+- [Live Demo](https://focus.osse.be/index.html) | [Frontend Repo](https://github.com/cstefc/focus_track_ui) | [Backend Repo](https://github.com/cstefc/focus_track_api)  
 
 ### **SmartBox**
 **Smart home prototype system (Java + Spring Boot + Android + IoT)**  
@@ -54,3 +54,4 @@ I combine a love for coding with discipline from sports like **kickboxing** and 
 
 ## 📫 Reach Me
 [LinkedIn](https://www.linkedin.com/in/stefosse) | [Email](mailto:stef@osse.be)
+
