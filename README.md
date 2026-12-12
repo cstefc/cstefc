@@ -42,10 +42,10 @@ I use AI deliberately in my workflow: planning is AI-enhanced, and code is AI-as
 
 ---
 
-## 🌱 Currently Exploring
-- **React & Material UI** – building dynamic, responsive UIs  
-- **Java Spring** – advanced backend & API development  
-- **Software Best Practices** – improving code quality, architecture, and maintainability  
+## 🌱 Currently Working On
+- **UX & functional design** – redesigning Focus Track around its core workflows
+- **Full-stack features** – daily planning and progress logging, end to end (Spring Boot + React)
+- **Planning like a product** – outcome-based sprints and well-scoped issues
 
 ---
 
